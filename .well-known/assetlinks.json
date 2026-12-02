@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.algosmiths.tastematch",
+      "sha256_cert_fingerprints": [
+        "24:0C:D1:E9:D8:DB:B3:FF:18:8D:52:E8:89:8D:3E:6B:6E:F2:A6:E4:3F:81:F6:99:B5:68:C3:1A:C6:88:51:EB",
+        "48:61:ED:D7:7D:A6:F6:31:16:10:E7:22:2B:27:F0:2C:F9:0E:C3:1F:23:F1:30:43:D4:B6:CD:C8:10:B0:E2:85",
+        "7D:7A:59:64:88:76:B9:C5:96:19:AC:07:AE:12:2B:94:C8:88:10:93:A1:0F:A2:F4:0D:36:EC:1E:90:F8:E9:17"
+      ]
+    }
+  }
+]
